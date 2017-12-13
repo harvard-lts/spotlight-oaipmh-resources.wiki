@@ -1,1 +1,1 @@
-Welcome to the spotlight-oaipmh-resources wiki!
+Welcome to the Spotlight OAI-PMH MODS harvester.  
