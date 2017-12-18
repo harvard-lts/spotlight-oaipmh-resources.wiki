@@ -75,3 +75,5 @@ Example 2 gives any name without a role of creator:
              mods-value: '!creator'
              subpaths:
                - subpath: namePart`
+
+A sample mapping file used for our virtual collections can be found here: [vc_mapping.yml](https://raw.githubusercontent.com/wiki/harvard-library/spotlight-oaipmh-resources/resources/vc_mapping.yml)
