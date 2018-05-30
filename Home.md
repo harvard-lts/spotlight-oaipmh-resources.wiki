@@ -15,7 +15,10 @@ The format takes this form:
            mods-value: xxx (optional)
            subpaths: (optional)
              - subpath: xxx
-             - subpath: xxx`
+             - subpath: xxx
+       xpath: xxx
+       xpath_namespace_prefix: xxx (optional)
+       xpath_namespace_def: xxx (optional)`
 
 Some working examples to see how the fields are used:
 Most basic:
