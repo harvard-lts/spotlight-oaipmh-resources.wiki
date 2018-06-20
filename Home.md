@@ -18,7 +18,7 @@ The format takes this form:
              - subpath: xxx
              - subpath: xxx
        xpath: 
-         - xpath-value: xxx
+         - xpath-value: xxx (repeatable)
            xpath-namespace-prefix: xxx (optional)
            xpath-namespace-def: xxx (optional)`
 
