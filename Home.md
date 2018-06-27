@@ -3,7 +3,7 @@ Welcome to the Spotlight OAI-PMH MODS harvester.  The harvester imports sets of 
 ## YAML Mapping File
 The format takes this form:
 
-    `- spotlight-field: xxx (field names should be lowercase, separated with dashes except for the suffix: firstpart-secondpart_ssim or _tesim) **NOTE: The field name comes from the initial Custom MD field that you add to Spotlight.  Creation Date becomes creation-date_ssim/tesim.  CAPITOL Name becomes capitol-name_ssim/tesim**
+    `- spotlight-field: xxx (field names should be lowercase, separated with dashes except for the suffix: firstpart-secondpart_ssim or _tesim) 
        multivalue-facets: "yes" (optional) - use this for splitting out multiple values to be faceted individually (ex - subjects)
        default-value: xxx (optional)
        delimiter: xxx (optional, what to separate all path values with.  Defaults to a space)
@@ -21,6 +21,8 @@ The format takes this form:
          - xpath-value: xxx (repeatable)
            xpath-namespace-prefix: xxx (optional)
            xpath-namespace-def: xxx (optional)`
+
+**NOTE: The spotlight-field name comes from the initial custom metadata field that you add to Spotlight.  'Creation Date' becomes creation-date_ssim/tesim.  'CAPITOL Name' becomes capitol-name_ssim/tesim**
 
 Some working examples to see how the fields are used:
 Most basic:
