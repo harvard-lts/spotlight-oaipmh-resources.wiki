@@ -4,7 +4,7 @@ Welcome to the Spotlight OAI-PMH MODS harvester.  The harvester imports sets of 
 The format takes this form:
 
     `- spotlight-field: xxx (field names should be lowercase, separated with dashes except for the suffix: firstpart-secondpart_ssim or _tesim) 
-       multivalue-facets: "yes" (optional) - use this for splitting out multiple values to be faceted individually (ex - subjects)
+       multivalue-breaks: "yes" (optional) - use this for splitting out multiple values to be broken on or faceted on individually (ex - subjects)
        default-value: xxx (optional)
        delimiter: xxx (optional, what to separate all path values with.  Defaults to a space)
        mods:
