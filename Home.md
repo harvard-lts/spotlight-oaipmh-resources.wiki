@@ -1,6 +1,6 @@
-Welcome to the Spotlight OAI-PMH MODS harvester.  The harvester imports sets of MODS metadata into Spotlight when given a URL, set, and mapping file.  The mapping file is a YAML file that maps the spotlight fields to the MODS paths.  The harvester uses two important gems: [mods](https://github.com/sul-dlss/mods/tree/master/lib/mods) and [ruby-oai](https://github.com/code4lib/ruby-oai/tree/master/lib/oai).
+Welcome to the Spotlight OAI-PMH MODS harvester.  The harvester imports sets of MODS or Solr metadata into Spotlight when given a URL, set, and mapping file.  The mapping file is a YAML file that maps the spotlight fields to the MODS paths or Solr paths.  The OAI-PMH harvester uses two important gems: [mods](https://github.com/sul-dlss/mods/tree/master/lib/mods) and [ruby-oai](https://github.com/code4lib/ruby-oai/tree/master/lib/oai).
 
-## YAML Mapping File
+## OAI-PMH YAML Mapping File
 The format takes this form:
 
     `- spotlight-field: xxx (field names should be lowercase, separated with dashes except for the suffix: firstpart-secondpart_ssim or _tesim) 
@@ -84,3 +84,12 @@ Example 2 gives any name without a role of creator:
                - subpath: namePart`
 
 A sample mapping file used for our virtual collections can be found here: [vc_mapping.yml](https://raw.githubusercontent.com/wiki/harvard-library/spotlight-oaipmh-resources/resources/vc_mapping.yml)
+
+## Solr YAML Mapping File
+
+    `- spotlight-field: xxx (field names should be separated with dashes except for the suffix: firstpart-secondpart_ssim or _tesim)
+       multivalue-breaks: "yes" (optional) - use this for splitting out multiple values to be broken on (and faceted on) individually (ex - subjects)
+       default-value: xxx (optional)
+       delimiter: xxx (optional, what to separate all path values with.  Defaults to a space)
+       solr-field:
+         - field-name: xxx (repeatable - all path fields will be concatenated)`
